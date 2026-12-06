@@ -75,10 +75,6 @@ $ python train_shriyans.py --epochs ∞ --lr curiosity
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MrPhantom2325&hide_border=true&background=141530&ring=33FF99&fire=FFB347&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=33FF99&sideLabels=C9D1D9&dates=8B949E&stroke=2A2D5A" alt="GitHub streak"/>
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/MrPhantom2325/MrPhantom2325/output/github-contribution-grid-snake.svg" alt="Contribution snake"/>
 </p>
 
