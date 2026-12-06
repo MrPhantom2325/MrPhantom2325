@@ -13,7 +13,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/shriyans-nayak-a38a02325/"><img src="https://img.shields.io/badge/LinkedIn-141530?style=for-the-badge&logo=linkedin&logoColor=33FF99" alt="LinkedIn"/></a>
   <a href="https://github.com/MrPhantom2325"><img src="https://img.shields.io/badge/GitHub-141530?style=for-the-badge&logo=github&logoColor=33FF99" alt="GitHub"/></a>
-  <img src="https://img.shields.io/badge/BMSCE-Gradient_Club-141530?style=for-the-badge&labelColor=141530&color=FFB347" alt="Gradient Club, BMSCE"/>
 </p>
 
 ---
@@ -25,8 +24,6 @@ class Shriyans:
     role      = "AI & ML Engineering Student"
     focus     = ["Neural Architecture Search", "Optimization", "AI Model Evaluation"]
     builds    = ["Scalable AI systems", "Full-stack apps", "IoT analytics"]
-    currently = ["Event Coordinator @ Gradient Club, BMSCE",
-                 "Design Head @ Gradient Club, BMSCE"]
     goal      = "Build impactful, efficient AI-driven systems"
 ```
 
@@ -34,30 +31,20 @@ I'm passionate about combining **AI, systems design, and practical impact**: fro
 
 ---
 
-## 🚀 What I'm Working On
+## 📟 Training Log
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧬 GA–PSO NAS Framework</h3>
-      Research on hybrid genetic-algorithm + particle-swarm Neural Architecture Search, using surrogate models to cut search cost.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔍 AI Model Auditing</h3>
-      Evaluation pipelines that use <b>small language models (SLMs)</b> to audit and stress-test AI models.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 Full-Stack Apps</h3>
-      Production-style applications built with <b>Next.js</b> on the front and <b>Spring Boot</b> on the back.
-    </td>
-    <td width="50%" valign="top">
-      <h3>📡 IoT + Real-Time Analytics</h3>
-      Connected hardware systems streaming sensor data into live dashboards.
-    </td>
-  </tr>
-</table>
+```diff
+$ python train_shriyans.py --epochs ∞ --lr curiosity
+
+  [epoch 001]  loss: 0.982  | init weights: Python, C++, Java
+  [epoch 008]  loss: 0.611  | + web stack: React, Next.js, Spring Boot
+  [epoch 015]  loss: 0.374  | + hardware: Raspberry Pi, Arduino, IoT analytics
+  [epoch 027]  loss: 0.148  | + deep learning: PyTorch, TensorFlow, OpenCV
+  [epoch 042]  loss: 0.031  | + research: GA–PSO NAS w/ surrogate modeling
++ [checkpoint] val_acc improving… saving → ./best_shriyans.pt
+! [warning]    coffee levels low, switching to chai
+- [early_stopping] disabled. still training.
+```
 
 ---
 
@@ -86,11 +73,6 @@ I'm passionate about combining **AI, systems design, and practical impact**: fro
 ---
 
 ## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MrPhantom2325&show_icons=true&hide_border=true&bg_color=141530&title_color=33FF99&icon_color=FFB347&text_color=C9D1D9&rank_icon=github" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrPhantom2325&layout=compact&hide_border=true&bg_color=141530&title_color=33FF99&text_color=C9D1D9" alt="Top languages"/>
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=MrPhantom2325&hide_border=true&background=141530&ring=33FF99&fire=FFB347&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=33FF99&sideLabels=C9D1D9&dates=8B949E&stroke=2A2D5A" alt="GitHub streak"/>
