@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/MrPhantom2325">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=33FF99&center=true&vCenter=true&width=620&lines=AI+%26+ML+Engineering+Student;Neural+Architecture+Search+%7C+GA%E2%80%93PSO+%7C+Surrogate+Models;Building+scalable+AI+systems+%26+full-stack+apps;%24+python+train.py+--epochs+100" alt="Typing intro" />
+   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=33FF99&center=true&vCenter=true&width=640&lines=End-to-End+AI+Engineer+in+the+making;Machine+Learning+%E2%80%A2+Deep+Learning+%E2%80%A2+GenAI;Strong+in+core+CS%2C+DSA+%26+clean+code;%24+python+train_shriyans.py+--epochs+%E2%88%9E" alt="Typing intro" />
   </a>
 </p>
 
