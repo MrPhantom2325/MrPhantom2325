@@ -42,7 +42,7 @@ $ python train_shriyans.py --epochs ∞ --lr curiosity
   [epoch 027]  loss: 0.148  | + deep learning: PyTorch, TensorFlow, OpenCV
   [epoch 042]  loss: 0.031  | + research: GA–PSO NAS w/ surrogate modeling
 + [checkpoint] val_acc improving… saving → ./best_shriyans.pt
-! [warning]    coffee levels low, switching to chai
+! [warning]    coffee levels low, switching to monster white
 - [early_stopping] disabled. still training.
 ```
 
