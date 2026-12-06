@@ -1,9 +1,10 @@
+<p align="center">
+  <img src="./assets/coder_den.gif" width="100%" alt="Pixel-art coder training a model on a rainy night">
+</p>
 
-![MasterHead](https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif)
 <h1 align="center">Hey, I am Shriyans Nayak 👋</h1>
 
 <p align="center">
-  <!-- <a href="https://vinayyele.live" target="_blank">🌐 Portfolio</a> • -->
   <a href="https://github.com/MrPhantom2325">💻 GitHub</a> • <a href="https://www.linkedin.com/in/shriyans-nayak-a38a02325/">🔗 LinkedIn</a>
 </p>
 
@@ -23,18 +24,20 @@ I also develop real-world solutions such as:
 
 I am passionate about combining **AI, systems design, and practical impact**.
 
-💡 **Interests:** ML, Deep Learning, Applied AI
+💡 **Interests:** ML, Deep Learning, Applied AI<br>
 🎯 **Goal:** Build impactful, efficient AI-driven systems
-- - - - 
- **Currently:**
+
+### 📌 Currently
 
 * 👨‍🎓 Event Coordinator @ Gradient Club, BMSCE
 * 🎨 Design Head @ Gradient Club, BMSCE
 
+---
+
 ## 🛠️ Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,pytorch,tensorflow,scikitlearn,opencv,fastapi,flask,nodejs,react,next,html,css,mongodb,firebase,supabase,docker,git,linux,ubuntu,vercel,googlecloud,postman,vscode,idea,figma,ps,ai,ae,raspberrypi,arduino&perline=12" />
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,pytorch,tensorflow,scikitlearn,opencv,fastapi,flask,nodejs,react,next,html,css,mongodb,firebase,supabase,docker,git,linux,ubuntu,vercel,googlecloud,postman,vscode,idea,figma,ps,ai,ae,raspberrypi,arduino&perline=12" />
 </p>
 
 ---
@@ -48,5 +51,5 @@ I am passionate about combining **AI, systems design, and practical impact**.
 > I build with logic, learn with curiosity, and keep the journey fun while crafting things that matter.
 
 ---
-> *Feel free to explore my repositories and drop a ⭐ if you find something interesting!*
 
+<p align="center"><i>Feel free to explore my repositories and drop a ⭐ if you find something interesting!</i></p>
